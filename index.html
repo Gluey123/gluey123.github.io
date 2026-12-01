@@ -1,32 +1,290 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Colby</title>
-  <meta name="description" content="Cybersecurity student focused on offensive security, pentesting, Active Directory, and web app security." />
+  <title>Colby | Cybersecurity Student & Offensive Security Analyst</title>
+  <meta name="description" content="Cybersecurity student focused on offensive security, pentesting, Active Directory, and web app security. California-based CTF competitor and builder." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <!-- Background Ambient Glows -->
   <div class="bg-texture"></div>
 
-  <main class="landing-page">
-    <section class="landing-block">
-      <h1>Colby</h1>
-      <p>
-        I'm a cybersecurity student in California focused on offensive security, penetration testing, Active Directory, and web application security. I compete, build, and write about what I learn. This site is where I publish my writeups, projects, and completed work.
-      </p>
-      <nav class="landing-links" aria-label="Primary links">
-        <a href="writeups.html">WRITEUPS - Concise documents that follow a traditional CTF writeup</a>
+  <!-- Global Header Navigation -->
+  <header class="global-header">
+    <div class="header-container">
+      <a href="index.html" class="header-logo">
+        <span class="logo-icon">🛡️</span>
+        <span class="logo-text">Colby<span class="accent-dot">.</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Primary site navigation">
+        <a href="index.html" class="nav-item active">Home</a>
+        <a href="writeups.html" class="nav-item">Writeups</a>
+        <a href="reports.html" class="nav-item">Reports</a>
+        <a href="blog.html" class="nav-item">Blog</a>
       </nav>
-      <nav class="landing-links landing-social" aria-label="Contact and social links">
-        <a href="https://github.com/Gluey123" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/colbyy/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:colbyheilner@gmail.com">Email</a>
-      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+        <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Body Page Container -->
+  <main class="page">
+
+    <!-- Hero Section -->
+    <section class="hero-section" aria-label="Introduction">
+      <div class="hero-profile">
+        <div class="profile-avatar">C</div>
+        <div class="profile-status">
+          <span class="pulse-dot"></span> Active in Labs
+        </div>
+      </div>
+      <div class="hero-info">
+        <h1>Colby</h1>
+        <p class="subtitle">Offensive Security & Active Directory Specialist</p>
+        <p class="bio">
+          I'm a California-based cybersecurity student specializing in Active Directory exploitation, web application testing, and enterprise network attack vectors. I spend my time building vulnerable environments, cracking active directory labs, and drafting highly detailed, production-grade technical writeups.
+        </p>
+        <div class="profile-links" aria-label="Social media links">
+          <a href="https://github.com/Gluey123" class="social-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/colbyy/" class="social-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+            LinkedIn
+          </a>
+          <a href="mailto:colbyheilner@gmail.com" class="social-btn">
+            <svg viewBox="0 0 24 24">
+              <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 4.621v-9.242l4.623 4.621zm.947.927l4.43 4.433 4.43-4.433 5.341 5.344h-19.542l5.341-5.344zm1.06-.927l4.623-4.621 4.623 4.621-4.623 4.621-4.623-4.621zm8.747.927l4.623-4.621v9.242l-4.623-4.621z"/>
+            </svg>
+            Email
+          </a>
+        </div>
+      </div>
     </section>
+
+    <!-- Lab Metrics / Milestone Showcase -->
+    <section class="milestones-section" aria-label="Platforms & Certifications">
+      <div class="milestones-grid">
+        <div class="milestone-card">
+          <div class="milestone-logo">🎯</div>
+          <div class="milestone-num">100%</div>
+          <div class="milestone-title">Hack Smarter Labs</div>
+          <div class="milestone-desc">Active Directory networks pwned</div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-logo">🛡️</div>
+          <div class="milestone-num">OSCP / PNPT</div>
+          <div class="milestone-title">Preparations</div>
+          <div class="milestone-desc">Active study & challenge boxes</div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-logo">💻</div>
+          <div class="milestone-num">Easy / Med</div>
+          <div class="milestone-title">Target Difficulty</div>
+          <div class="milestone-desc">Enterprise environments compromised</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Active Directory Attack Path Visualizer -->
+    <section class="dashboard-section" aria-label="Active Directory Attack Path Visualizer">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span>⚡</span> Active Directory Lab Explorer
+        </h2>
+        <!-- Lab Network Selector -->
+        <div class="visualizer-tabs" role="tablist" aria-label="Select Lab Network">
+          <button id="tab-arasaka" class="tab-btn active" role="tab" aria-selected="true" aria-controls="visualizer-panel">Arasaka Network</button>
+          <button id="tab-lumon" class="tab-btn" role="tab" aria-selected="false" aria-controls="visualizer-panel">Lumon Network</button>
+        </div>
+      </div>
+
+      <p class="skills-intro" style="margin-top: -0.5rem; margin-bottom: 1.5rem;">
+        Click through the interactive nodes below to visualize the multi-stage attack chains used to compromise these Active Directory target domains.
+      </p>
+
+      <div class="visualizer-container" id="visualizer-panel">
+        <!-- Vertical/Horizontal Node List -->
+        <div class="visualizer-graph" role="tablist" aria-label="Attack Path Steps">
+          <button class="visualizer-node active" data-step="0" role="tab" aria-selected="true">
+            <span class="node-badge">1</span>
+            <span class="node-label">Foothold</span>
+          </button>
+          <button class="visualizer-node" data-step="1" role="tab" aria-selected="false">
+            <span class="node-badge">2</span>
+            <span class="node-label">Recon / Harvest</span>
+          </button>
+          <button class="visualizer-node" data-step="2" role="tab" aria-selected="false">
+            <span class="node-badge">3</span>
+            <span class="node-label">Pivot</span>
+          </button>
+          <button class="visualizer-node" data-step="3" role="tab" aria-selected="false">
+            <span class="node-badge">4</span>
+            <span class="node-label">Abuse / Escalation</span>
+          </button>
+          <button class="visualizer-node" data-step="4" role="tab" aria-selected="false">
+            <span class="node-badge">5</span>
+            <span class="node-label">Misconfig Exploitation</span>
+          </button>
+          <button class="visualizer-node" data-step="5" role="tab" aria-selected="false">
+            <span class="node-badge">6</span>
+            <span class="node-label">Domain Admin</span>
+          </button>
+        </div>
+
+        <!-- Info Detail Display Box -->
+        <div class="visualizer-info" id="info-display" aria-live="polite">
+          <div class="info-title-row">
+            <h3 class="info-title" id="info-node-title">Initial Credential Foothold</h3>
+            <span class="info-vuln-badge" id="info-node-vuln">Assumed Breach</span>
+          </div>
+          <p class="info-desc" id="info-node-desc">
+            The pentest operates under an assumed breach scenario, beginning with a valid standard domain user account to emulate an internal threat or successful phishing landing.
+          </p>
+          <div class="info-meta-grid">
+            <div class="info-meta-item">
+              <span class="meta-label">Compromised Target</span>
+              <span class="meta-value" id="info-node-target">faraday (Domain User)</span>
+            </div>
+            <div class="info-meta-item">
+              <span class="meta-label">Primary Tool</span>
+              <span class="meta-value" id="info-node-tool">NetExec (nxc)</span>
+            </div>
+          </div>
+          <div class="info-code">
+            <div class="meta-label" style="margin-bottom: 0.35rem;">Command Executed</div>
+            <pre><code id="info-node-command">nxc smb 10.0.30.225 -u faraday -p hacksmarter123</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills and Tool Inventory Section -->
+    <section class="skills-section" aria-label="Technical Skills Inventory">
+      <h2 class="label" style="margin-bottom: 0.5rem;">Core Competencies & Toolbelt</h2>
+      <p class="skills-intro">
+        My technical competencies mapped directly to real-world exploits, security frameworks, and professional pentesting utilities. Click any tag to highlight connected concepts.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-card-icon">👑</span>
+            Active Directory Security
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Kerberoasting</span>
+            <span class="skill-tag">AS-REP Roasting</span>
+            <span class="skill-tag">ADCS ESC1</span>
+            <span class="skill-tag">Shadow Credentials</span>
+            <span class="skill-tag">DCSync (Secretsdump)</span>
+            <span class="skill-tag">LAPS Password Theft</span>
+            <span class="skill-tag">GenericAll / GenericWrite</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-card-icon">🛠️</span>
+            Pentesting Toolbelt
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">BloodHound</span>
+            <span class="skill-tag">NetExec (nxc)</span>
+            <span class="skill-tag">Certipy</span>
+            <span class="skill-tag">pywhisker</span>
+            <span class="skill-tag">Responder</span>
+            <span class="skill-tag">Evil-WinRM</span>
+            <span class="skill-tag">Hashcat</span>
+            <span class="skill-tag">Burp Suite</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-card-icon">🖥️</span>
+            Operating Systems & Security
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Windows Server</span>
+            <span class="skill-tag">Active Directory Domain</span>
+            <span class="skill-tag">Kali Linux</span>
+            <span class="skill-tag">Registry Hives Dump</span>
+            <span class="skill-tag">DPAPI-NG Decryption</span>
+            <span class="skill-tag">DCC2 Cached Creds</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-card-icon">💻</span>
+            Scripting & Engineering
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python (dpapi, scripts)</span>
+            <span class="skill-tag">PowerShell / Cmdlets</span>
+            <span class="skill-tag">Bash Scripting</span>
+            <span class="skill-tag">Command Injection</span>
+            <span class="skill-tag">CVE-2025-24054 Exploitation</span>
+            <span class="skill-tag">Git / GitHub Pages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Homepage Action Buttons -->
+    <section class="block" style="text-align: center; margin-top: 2rem; margin-bottom: 2rem;">
+      <h2 class="label" style="text-align: center; margin-bottom: 1rem;">Ready to explore the work?</h2>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 1rem;">
+        <a href="writeups.html" class="social-btn" style="background-color: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600;">
+          📂 View Traditional Writeups
+        </a>
+        <a href="reports.html" class="social-btn">
+          📋 Access Reports
+        </a>
+        <a href="blog.html" class="social-btn">
+          ✍️ Read Blog Posts
+        </a>
+      </div>
+    </section>
+
   </main>
 
+  <!-- Global Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="writeups.html">Writeups</a>
+        <a href="reports.html">Reports</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> Colby. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

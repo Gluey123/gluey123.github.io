@@ -1,32 +1,59 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Colby</title>
-  <meta name="description" content="Cybersecurity student focused on offensive security, pentesting, Active Directory, and web app security." />
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<main>
 
-  <div class="bg-texture"></div>
+  <h1>Colby</h1>
 
-  <main class="landing-page">
-    <section class="landing-block">
-      <h1>Colby</h1>
-      <p>
-        I'm a cybersecurity student in California focused on offensive security, penetration testing, Active Directory, and web application security. I compete, build, and write about what I learn. This site is where I publish my writeups, projects, and completed work.
-      </p>
-      <nav class="landing-links" aria-label="Primary links">
-        <a href="writeups.html">WRITEUPS - Concise documents that follow a traditional CTF writeup</a>
-      </nav>
-      <nav class="landing-links landing-social" aria-label="Contact and social links">
-        <a href="https://github.com/Gluey123" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/colbyy/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:colbyheilner@gmail.com">Email</a>
-      </nav>
-    </section>
-  </main>
+  <p>
+    Cybersecurity student in California. Right now that mostly means Active Directory
+    and web app labs on Hack Smarter and Hack The Box, plus CTFs like USCC.
+    This is where I put my notes and writeups from that.
+  </p>
 
+  <p>
+    <a href="https://github.com/Gluey123">github</a> /
+    <a href="https://www.linkedin.com/in/colbyy/">linkedin</a> /
+    <a href="mailto:colbyheilner@gmail.com">email</a>
+  </p>
+
+  <h2>Writeups</h2>
+  <ul class="posts">
+    {% assign posts = site.writeups | sort: "date" | reverse %}
+    {% for post in posts %}
+    <li><span class="date">{{ post.date | date: "%Y-%m-%d" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+
+  {% if site.blogs.size > 0 %}
+  <h2>Blog</h2>
+  <ul class="posts">
+    {% assign posts = site.blogs | sort: "date" | reverse %}
+    {% for post in posts %}
+    <li><span class="date">{{ post.date | date: "%Y-%m-%d" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if site.reports.size > 0 %}
+  <h2>Reports</h2>
+  <ul class="posts">
+    {% assign posts = site.reports | sort: "date" | reverse %}
+    {% for post in posts %}
+    <li><span class="date">{{ post.date | date: "%Y-%m-%d" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+</main>
 </body>
 </html>

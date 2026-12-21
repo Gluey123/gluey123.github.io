@@ -1,29 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{{ page.title }} Colby</title>
-  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} - Colby</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
 </head>
 <body>
+<main>
 
-  <main class="post-page">
+  <p><a href="{{ '/' | relative_url }}">&larr; home</a></p>
 
-    <a class="blog-back" href="{{ page.section_url | relative_url }}">back to {{ page.section }}</a>
+  <h1>{{ page.title }}</h1>
+  <p class="date">{{ page.date | date: "%Y-%m-%d" }}</p>
 
-    <p class="post-page-date">{{ page.date | date: "%b %Y" }}</p>
-    <h1 class="post-page-title">{{ page.title }}</h1>
+  <article>
+    {{ content }}
+  </article>
 
-    <div class="post-content">
-      {{ content }}
-    </div>
+  <hr>
+  <p><a href="{{ '/' | relative_url }}">&larr; home</a></p>
 
-    <div class="post-footer-nav">
-      <a href="{{ page.section_url | relative_url }}">back to {{ page.section }}</a>
-    </div>
-
-  </main>
-
+</main>
 </body>
 </html>

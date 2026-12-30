@@ -1,29 +1,6 @@
 ---
+layout: default
+title: Writeups
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Writeups - Colby</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<main>
-
-  <p><a href="index.html">&larr; home</a></p>
-
-  <h1>Writeups</h1>
-
-  <ul class="posts">
-    {% assign posts = site.writeups | sort: "date" | reverse %}
-    {% for post in posts %}
-    <li><span class="date">{{ post.date | date: "%Y-%m-%d" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-    {% else %}
-    <li>Nothing here yet.</li>
-    {% endfor %}
-  </ul>
-
-</main>
-</body>
-</html>
+<h1>Writeups</h1>
+{% include posts.html items=site.writeups %}

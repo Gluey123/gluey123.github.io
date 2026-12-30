@@ -1,27 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title }} - Colby</title>
-  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
-  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
-</head>
-<body>
-<main>
-
-  <p><a href="{{ '/' | relative_url }}">&larr; home</a></p>
-
+---
+layout: default
+---
+<article class="post">
   <h1>{{ page.title }}</h1>
-  <p class="date">{{ page.date | date: "%Y-%m-%d" }}</p>
-
-  <article>
-    {{ content }}
-  </article>
-
-  <hr>
-  <p><a href="{{ '/' | relative_url }}">&larr; home</a></p>
-
-</main>
-</body>
-</html>
+  <p class="date">{{ page.date | date: "%-d %b %Y" }}</p>
+  {{ content }}
+</article>
+<p class="back"><a href="{{ page.section_url | relative_url }}">&larr; All {{ page.section }}</a></p>

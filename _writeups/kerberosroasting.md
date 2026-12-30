@@ -1,6 +1,6 @@
 ---
 title: "Intro to Kerberos Roasting & Active Directory Abuse"
-author: "Glueyy - Formatted with Gemini"
+author: Glueyy
 date: 2026-06-15
 description: "Kerberoasting explained end to end - how the protocol is abused, how to identify and crack roastable accounts, and why it works."
 tags: ["Guided Lab", "Kerberoasting"]

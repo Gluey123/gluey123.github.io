@@ -13,7 +13,7 @@
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
     <a href="{{ '/writeups.html' | relative_url }}"{% if page.url == '/writeups.html' %} aria-current="page"{% endif %}>Writeups</a>
-    {% if site.blogs.size > 0 %}<a href="{{ '/blog.html' | relative_url }}">Blog</a>{% endif %}
+    <a href="{{ '/blog.html' | relative_url }}"{% if page.url == '/blog.html' %} aria-current="page"{% endif %}>Blog</a>
     {% if site.reports.size > 0 %}<a href="{{ '/reports.html' | relative_url }}">Reports</a>{% endif %}
     <a href="{{ '/about.html' | relative_url }}"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a>
   </nav>
